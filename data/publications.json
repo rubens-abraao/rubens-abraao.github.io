@@ -47,9 +47,21 @@
     },
     {
       "year": 2026,
+      "venue": "SBES",
+      "title": "Cognitive Barriers in Software Security: A Study of Novices’ Interpretation of SAST Reports",
+      "url": "https://doi.org/10.5753/sbes.2026.26192"
+    },
+    {
+      "year": 2026,
       "venue": "Anais do 38º Incitel",
       "title": "Comparing Package-Based and Sprint-Based Delivery Structures: An Experience Report in an RD&I Environment",
       "url": "https://inatel.br/incitel/documents/anais-incitel-2026.pdf#page=119"
+    },
+    {
+      "year": 2026,
+      "venue": "Simpósio Brasileiro de Testes de Software Sistemático e Automatizado",
+      "title": "Do SAST Alerts Become Reproducible Tests? Evaluating Context-Enriched LLMs for Security Verification",
+      "url": "https://doi.org/10.5753/sast.2026.31274"
     },
     {
       "year": 2026,
@@ -158,5 +170,5 @@
       "url": "https://doi.org/10.5281/zenodo.17772958"
     }
   ],
-  "updated": "2026-11-23"
+  "updated": "2026-11-30"
 }
