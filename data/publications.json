@@ -47,12 +47,6 @@
     },
     {
       "year": 2026,
-      "venue": "SBES",
-      "title": "Cognitive Barriers in Software Security: A Study of Novices’ Interpretation of SAST Reports",
-      "url": "https://doi.org/10.5753/sbes.2026.26192"
-    },
-    {
-      "year": 2026,
       "venue": "Anais do 38º Incitel",
       "title": "Comparing Package-Based and Sprint-Based Delivery Structures: An Experience Report in an RD&I Environment",
       "url": "https://inatel.br/incitel/documents/anais-incitel-2026.pdf#page=119"
@@ -148,9 +142,21 @@
       "venue": "Zenodo",
       "title": "AstridBot: Evaluation of an AI-Enabled Conversational System for Supporting Novice Use of Nmap",
       "url": "https://doi.org/10.5281/zenodo.21828438"
+    },
+    {
+      "year": 2026,
+      "venue": "Zenodo",
+      "title": "Can LLMs Transform SAST Alerts into Reproducible Security Tests?",
+      "url": "https://doi.org/10.5072/zenodo.652063"
     }
   ],
   "datasets": [
+    {
+      "year": 2026,
+      "venue": "Zenodo",
+      "title": "Cognitive Barriers in Software Security: A Study of Novices’ Interpretation of SAST Reports",
+      "url": "https://doi.org/10.5753/sbes.2026.26192"
+    },
     {
       "year": 2026,
       "venue": "Zenodo",
@@ -170,5 +176,5 @@
       "url": "https://doi.org/10.5281/zenodo.17772958"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }
